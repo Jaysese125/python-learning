@@ -11,59 +11,142 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 ```text
 .
 ├── README.md
+│
 ├── .vscode/
 │   └── settings.json
+│
 ├── Install_Python/
-│   ├── 01_How_Do_You_Install/
+│   ├── 01_How_Do_You_Install_Configure_and_Use_Python_in_Your_Local_Environment/
+│   │   ├── install.png
+│   │   └── notes.md
+│   │
 │   ├── 02_Python_Installation_Review/
+│   │   └── notes.md
+│   │
 │   └── 03_Python_Installation_Quiz/
+│       └── notes.md
+│
 └── Python_Basics/
     ├── 01_Introduction_to_Python/
+    │   ├── introduction.png
+    │   └── notes.md
+    │
     ├── 02_Variables_and_Data_Types/
+    │   ├── notes.md
+    │   ├── variables.png
+    │   └── variables.py
+    │
     ├── 03_Report_card_printer/
+    │   ├── notes.md
+    │   ├── printer.py
+    │   └── report_card_printer.png
+    │
     ├── 04_Introduction_to_Strings/
+    │   ├── notes.md
+    │   ├── strings.png
+    │   └── strings.py
+    │
     ├── 05_Build_an_Employee_Profile_Generator/
+    │   ├── notes.md
+    │   ├── profile_generator.png
+    │   └── profile_generator.py
+    │
     ├── 06_Build_an_Employee_Profile_Validation/
+    │   ├── notes.md
+    │   ├── profile_validator.png
+    │   └── profile_validator.py
+    │
     ├── 07_Numbers_and_Mathematical_Operations/
+    │   ├── notes.md
+    │   ├── numbers.png
+    │   └── numbers.py
+    │
     ├── 08_Build_a_Bill_Splitter/
+    │   ├── bill.py
+    │   ├── bill_splitter.png
+    │   └── notes.md
+    │
     ├── 09_Booleans_and_Conditionals/
+    │   ├── bools.png
+    │   ├── bools.py
+    │   └── notes.md
+    │
     ├── 10_Build_a_Movie_Ticket_Booking_Calculator/
+    │   ├── movtix.png
+    │   ├── movtix.py
+    │   └── notes.md
+    │
     ├── 11_Build_a_Travel_Weather_Planner/
+    │   ├── notes.md
+    │   ├── planner.png
+    │   └── planner.py
+    │
     ├── 12_Understanding_Function_and_Scope/
+    │   ├── functions.png
+    │   ├── functions.py
+    │   └── notes.md
+    │
     ├── 13_Build_a_Kitchen_Inventory_Tracker/
-    ├── 14_Build_an_Apply_Discount_Funtion/
+    │   ├── notes.md
+    │   ├── tracker.png
+    │   └── tracker.py
+    │
+    ├── 14_Build_an_Apply_Discount_Function/
+    │   ├── discount.png
+    │   ├── discount.py
+    │   └── notes.md
+    │
     ├── 15_Build_a_Caesar_Cipher/
+    │   ├── cipher.png
+    │   ├── notes.md
+    │   └── cipher.py
+    │
     ├── 16_Build_an_RPG_Character/
+    │   ├── notes.md
+    │   ├── rpg.png
+    │   └── rpg.py
+    │
     ├── 17_Python_Basics_Review/
-    └── 18_Pyhton_Basics_Quiz/
+    │   ├── notes.md
+    │   └── review.png
+    │
+    └── 18_Python_Basics_Quiz/
+        ├── notes.md
+        └── quiz.png
 ```
 
-### Repository Contents
+## 📚 Repository Contents
 
 Each module contains learning materials and exercises.
 
 - 📝 `notes.md` – Personal documentation of concepts, syntax, examples, and lessons learned.
 - 💻 `.py` – Python practice scripts and project solutions.
-- 📸 `.png` – Screenshots documenting completed exercises, challenges, and assessments.
+- 📸 `.png` – Screenshots documenting exercises, challenges, and assessments.
 - ⚙️ `.vscode/settings.json` – Visual Studio Code workspace settings.
 
 ## 🗺️ Course Progress
 
 ### 1. Install Python
 
-This section covers the initial setup and installation of Python.
+This section covers installing Python and setting up a local development environment.
 
-- [ ] **01 – How Do You Install?**
-  - Learning how to install Python.
-  - Understanding the Python installation process.
-  - Setting up the development environment.
+- [ ] **01 – How Do You Install, Configure, and Use Python in Your Local Environment?**
+  - Installing Python on Windows, macOS, and Linux.
+  - Verifying the Python installation.
+  - Understanding terminals and Python commands.
+  - Setting up VS Code and the Python extension.
+  - Selecting a Python interpreter.
+  - Running Python scripts locally.
+  - Using the Python interactive shell and understanding REPL.
 
 - [ ] **02 – Python Installation Review**
-  - Reviewing the Python installation process.
-  - Reinforcing important installation concepts.
+  - Reviewing Python installation on different operating systems.
+  - Understanding terminals, code editors, and IDEs.
+  - Reviewing Python interpreters and running scripts.
+  - Revisiting the Python interactive shell and REPL.
 
 - [ ] **03 – Python Installation Quiz**
-  - Testing knowledge of Python installation and setup.
+  - Testing knowledge of Python installation and local development setup.
 
 ### 2. Python Basics
 
@@ -71,7 +154,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
 
 - [x] **01 – Introduction to Python**
   - Understanding Python and its purpose.
-  - Common applications in software development, automation, data science, and cybersecurity.
+  - Exploring common applications of Python.
 
 - [x] **02 – Variables and Data Types**
   - Variable declaration and naming conventions.
@@ -205,7 +288,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
 
 | Section | Progress |
 |---|---|
-| Install Python | 3 modules |
+| Install Python | 3 modules documented; completion not yet marked |
 | Python Basics | 18/18 modules completed |
 | Python Basics Quiz | Passed (19/20) |
 
@@ -218,7 +301,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
 - [ ] Apply Python to scripting, automation, networking, and cybersecurity.
 - [ ] Build a portfolio of practical programming projects.
 
-## 📚 Learning Resource
+## 📖 Learning Resource
 
 - [freeCodeCamp – Python Certification](https://www.freecodecamp.org/learn/)
 
