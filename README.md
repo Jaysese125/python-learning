@@ -21,9 +21,11 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 │   │   └── notes.md
 │   │
 │   ├── 02_Python_Installation_Review/
+│   │   ├── install_review.png
 │   │   └── notes.md
 │   │
 │   └── 03_Python_Installation_Quiz/
+│       ├── install_quiz.png
 │       └── notes.md
 │
 └── Python_Basics/
@@ -130,7 +132,8 @@ Each module contains learning materials and exercises.
 
 This section covers installing Python and setting up a local development environment.
 
-- [ ] **01 – How Do You Install, Configure, and Use Python in Your Local Environment?**
+- [x] **01 – How Do You Install, Configure, and Use Python in Your Local Environment?**
+
   - Installing Python on Windows, macOS, and Linux.
   - Verifying the Python installation.
   - Understanding terminals and Python commands.
@@ -139,35 +142,43 @@ This section covers installing Python and setting up a local development environ
   - Running Python scripts locally.
   - Using the Python interactive shell and understanding REPL.
 
-- [ ] **02 – Python Installation Review**
+- [x] **02 – Python Installation Review**
+
   - Reviewing Python installation on different operating systems.
   - Understanding terminals, code editors, and IDEs.
   - Reviewing Python interpreters and running scripts.
   - Revisiting the Python interactive shell and REPL.
 
-- [ ] **03 – Python Installation Quiz**
-  - Testing knowledge of Python installation and local development setup.
+- [x] **03 – Python Installation Quiz**
+
+  - Completed the 10-question Python Installation Quiz.
+  - Achieved a score of **10/10 (100%)**.
+  - Exceeded the passing requirement of 9/10.
 
 ### 2. Python Basics
 
 This section focuses on Python fundamentals, syntax, problem-solving, and practical programming exercises.
 
 - [x] **01 – Introduction to Python**
+
   - Understanding Python and its purpose.
   - Exploring common applications of Python.
 
 - [x] **02 – Variables and Data Types**
+
   - Variable declaration and naming conventions.
   - The `print()` function.
   - Integers, floats, strings, and Booleans.
   - Checking data types using `type()` and `isinstance()`.
 
 - [x] **03 – Report Card Printer**
+
   - Applying Python variables and data types.
   - Displaying formatted information.
   - Practicing output formatting.
 
 - [x] **04 – Introduction to Strings**
+
   - String creation and multiline strings.
   - Escape sequences.
   - String indexing, length, and immutability.
@@ -175,18 +186,21 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - String slicing and common string methods.
 
 - [x] **05 – Build an Employee Profile Generator**
+
   - String concatenation and augmented assignment.
   - Type conversion using `str()`.
   - Formatting output with f-strings.
   - String slicing.
 
 - [x] **06 – Build an Employee Profile Validation**
+
   - String searching using `find()`.
   - Substring checking using `in`.
   - Cleaning strings using `strip()`, `lower()`, and `title()`.
   - Validating prefixes and suffixes.
 
 - [x] **07 – Numbers and Mathematical Operations**
+
   - Arithmetic operations with integers and floats.
   - Modulo (`%`), floor division (`//`), and exponentiation (`**`).
   - Floating-point precision.
@@ -195,11 +209,13 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Augmented assignment operators.
 
 - [x] **08 – Build a Bill Splitter**
+
   - Applying mathematical operations.
   - Calculating percentages and splitting bills.
   - Using `round()` for financial calculations.
 
 - [x] **09 – Booleans and Conditionals**
+
   - Comparison operators.
   - `if`, `elif`, and `else` statements.
   - Indentation and `pass`.
@@ -209,18 +225,21 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Identity operators (`is`, `is not`) and `None`.
 
 - [x] **10 – Build a Movie Ticket Booking Calculator**
+
   - Combining conditions using `and` and `or`.
   - Operator precedence and parentheses.
   - Nested conditional statements.
   - Applying truthy and falsy values.
 
 - [x] **11 – Build a Travel Weather Planner**
+
   - Evaluating commuting conditions.
   - Combining distance, weather, and vehicle availability.
   - Applying Boolean operators.
   - Using conditional statements to evaluate multiple conditions.
 
 - [x] **12 – Understanding Functions and Scope**
+
   - Defining reusable functions using `def`.
   - Positional and keyword arguments.
   - Returning values using `return`.
@@ -230,6 +249,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Understanding parameter reassignment and argument passing.
 
 - [x] **13 – Build a Kitchen Inventory Tracker**
+
   - Creating reusable functions for inventory management.
   - Working with parameters and arguments.
   - Understanding local and global variables.
@@ -239,6 +259,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Assigning returned values to update variables.
 
 - [x] **14 – Build an Apply Discount Function**
+
   - Defining functions with multiple parameters.
   - Validating data types using `isinstance()`.
   - Checking numeric values using conditionals.
@@ -248,6 +269,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Returning calculated final prices.
 
 - [x] **15 – Build a Caesar Cipher**
+
   - Understanding the Caesar cipher encryption technique.
   - Using string operations to shift alphabet characters.
   - Creating translation tables with `str.maketrans()`.
@@ -259,6 +281,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Exploring basic cryptography and cipher weaknesses.
 
 - [x] **16 – Build an RPG Character**
+
   - Creating a reusable `create_character()` function.
   - Validating character names and attributes.
   - Checking integer values while excluding Boolean values.
@@ -269,6 +292,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Formatting multiline character profiles using f-strings.
 
 - [x] **17 – Python Basics Review**
+
   - Reviewing Python variables and data types.
   - Revisiting string operations and methods.
   - Practicing mathematical and comparison operators.
@@ -279,6 +303,7 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
   - Practicing default parameter values.
 
 - [x] **18 – Python Basics Quiz**
+
   - Completed the 20-question Python Basics assessment.
   - Achieved a score of **19/20 (95%)**.
   - Reviewed incorrect answers and reinforced weak concepts.
@@ -286,11 +311,11 @@ This section focuses on Python fundamentals, syntax, problem-solving, and practi
 
 ## 📊 Learning Progress
 
-| Section | Progress |
-|---|---|
-| Install Python | 3 modules documented; completion not yet marked |
-| Python Basics | 18/18 modules completed |
-| Python Basics Quiz | Passed (19/20) |
+| Section            | Progress                                            |
+| ------------------ | --------------------------------------------------- |
+| Install Python     | 1 of 3 modules marked complete; quiz passed (10/10) |
+| Python Basics      | 18/18 modules completed                             |
+| Python Basics Quiz | Passed (19/20)                                      |
 
 ## 🎯 My Goals
 
