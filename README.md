@@ -48,8 +48,6 @@ My goal is to understand Python fundamentals and develop the ability to write pr
     ├── 17_Python_Basics_Review/
     └── 18_Python_Basics_Quiz/
 ```
-*(Note: To save space in the README, I collapsed the sub-folders for Install Python and Python Basics. All files are safely in your actual repository!)*
-
 ## 📚 Repository Contents
 
 Each lesson contains learning materials and exercises.
