@@ -24,7 +24,8 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 │   ├── 01_Working_with_Loops_and_Sequences/
 │   │   ├── What_Are_Lists_and_How_Do_They_Work/
 │   │   ├── What_Are_Some_Common_Methods_Used_For_Lists/
-│   │   └── What_Are_Tuples_and_How_Do_They_Work/
+│   │   ├── What_Are_Tuples_and_How_Do_They_Work/
+│   │   └── What_Are_Some_Common_Methods_for_Tuples/
 │   │
 │   └── 02_Build_a_PIN_Extractor/
 │
@@ -48,6 +49,7 @@ My goal is to understand Python fundamentals and develop the ability to write pr
     ├── 17_Python_Basics_Review/
     └── 18_Python_Basics_Quiz/
 ```
+
 ## 📚 Repository Contents
 
 Each lesson contains learning materials and exercises.
@@ -95,9 +97,13 @@ This section introduces Python sequences and prepares for working with loops and
   - Slicing and lexicographical comparison.
   - Choosing between tuples and lists.
 
+- [x] **What Are Some Common Methods for Tuples?**
+  - Counting occurrences using `count()`.
+  - Finding index locations using `index()` (with optional start and stop arguments).
+  - Returning sorted lists from tuples using `sorted()` (with `key` and `reverse` arguments).
+
 #### 02 – Build a PIN Extractor
 - [x] **Build a PIN Extractor**
-  - *(Add a quick note here about what the project did!)*
 
 ## 📊 Learning Progress
 
@@ -105,7 +111,7 @@ This section introduces Python sequences and prepares for working with loops and
 |---|---|
 | Install Python | 3/3 modules completed |
 | Python Basics | 18/18 modules completed |
-| Loops and Sequences | 4/4 modules completed |
+| Loops and Sequences | 5/5 modules completed |
 
 ## 🎯 My Goals
 
