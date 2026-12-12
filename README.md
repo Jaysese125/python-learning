@@ -22,6 +22,7 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 │
 ├── Loops_and_Sequences/
 │   ├── 01_Working_with_Loops_and_Sequences/
+│   │   ├── How_Do_Loops_Work/
 │   │   ├── What_Are_Lists_and_How_Do_They_Work/
 │   │   ├── What_Are_Some_Common_Methods_Used_For_Lists/
 │   │   ├── What_Are_Tuples_and_How_Do_They_Work/
@@ -76,6 +77,13 @@ This section introduces Python sequences and prepares for working with loops and
 
 #### 01 – Working with Loops and Sequences
 
+- [x] **How Do Loops Work?**
+  - Using `for` loops to iterate over sequences.
+  - Using `while` loops for conditional repetition.
+  - Nesting loops.
+  - Using `break` and `continue` to control loop flow.
+  - Using the `else` clause with loops.
+
 - [x] **What Are Lists and How Do They Work?**
   - Creating lists, accessing elements, and negative indexing.
   - Converting iterables using `list()` and `split()`.
@@ -111,7 +119,7 @@ This section introduces Python sequences and prepares for working with loops and
 |---|---|
 | Install Python | 3/3 modules completed |
 | Python Basics | 18/18 modules completed |
-| Loops and Sequences | 5/5 modules completed |
+| Loops and Sequences | 6/6 modules completed |
 
 ## 🎯 My Goals
 
