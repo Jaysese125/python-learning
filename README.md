@@ -24,9 +24,10 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 │   ├── 01_Working_with_Loops_and_Sequences/
 │   │   ├── How_Do_Loops_Work/
 │   │   ├── What_Are_Lists_and_How_Do_They_Work/
+│   │   ├── What_Are_Ranges_and_How_Can_You_Use_Them_in_a_Loop/
+│   │   ├── What_Are_Some_Common_Methods_for_Tuples/
 │   │   ├── What_Are_Some_Common_Methods_Used_For_Lists/
-│   │   ├── What_Are_Tuples_and_How_Do_They_Work/
-│   │   └── What_Are_Some_Common_Methods_for_Tuples/
+│   │   └── What_Are_Tuples_and_How_Do_They_Work/
 │   │
 │   └── 02_Build_a_PIN_Extractor/
 │
@@ -90,6 +91,12 @@ This section introduces Python sequences and prepares for working with loops and
   - Updating, deleting, and checking membership (`in`).
   - Working with nested lists, unpacking, and slicing.
 
+- [x] **What Are Ranges and How Can You Use Them in a Loop?**
+  - Using the `range()` function with `start`, `stop`, and `step` arguments.
+  - Generating sequences in decrementing order.
+  - Converting ranges to lists.
+  - Avoiding `TypeError` with floats and missing arguments.
+
 - [x] **What Are Some Common Methods Used for Lists?**
   - Adding elements using `append()`, `extend()`, and `insert()`.
   - Removing elements using `remove()`, `pop()`, and `clear()`.
@@ -119,7 +126,7 @@ This section introduces Python sequences and prepares for working with loops and
 |---|---|
 | Install Python | 3/3 modules completed |
 | Python Basics | 18/18 modules completed |
-| Loops and Sequences | 6/6 modules completed |
+| Loops and Sequences | 7/7 modules completed |
 
 ## 🎯 My Goals
 
