@@ -23,6 +23,7 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 ├── Loops_and_Sequences/
 │   ├── 01_Working_with_Loops_and_Sequences/
 │   │   ├── How_Do_Loops_Work/
+│   │   ├── What_Are_Lambda_Functions_and_How_Do_They_Work/
 │   │   ├── What_Are_Lists_and_How_Do_They_Work/
 │   │   ├── What_Are_List_Comprehensions_and_What_Are_Some_Useful_Functions_to_Work_with_Lists/
 │   │   ├── What_Are_Ranges_and_How_Can_You_Use_Them_in_a_Loop/
@@ -87,6 +88,12 @@ This section introduces Python sequences and prepares for working with loops and
   - Using `break` and `continue` to control loop flow.
   - Using the `else` clause with loops.
 
+- [x] **What Are Lambda Functions and How Do They Work?**
+  - Writing anonymous inline functions with `lambda`.
+  - Using lambda with `filter()` and `map()`.
+  - Best practices: don't assign lambda to a variable, don't write overly complex lambdas.
+  - When to use `lambda` vs. `def`.
+
 - [x] **What Are Lists and How Do They Work?**
   - Creating lists, accessing elements, and negative indexing.
   - Converting iterables using `list()` and `split()`.
@@ -143,7 +150,7 @@ This section introduces Python sequences and prepares for working with loops and
 |---|---|
 | Install Python | 3/3 modules completed |
 | Python Basics | 18/18 modules completed |
-| Loops and Sequences | 9/9 modules completed |
+| Loops and Sequences | 10/10 modules completed |
 
 ## 🎯 My Goals
 
