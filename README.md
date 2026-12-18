@@ -349,10 +349,3 @@ This section introduces Python sequences and prepares for working with loops and
 
 ---
 *This repository is a record of my progress, practice, mistakes, and improvements as I continue learning Python.* 🐍
-
-
-```bash
-git add .
-git commit -m "Completed PIN Extractor workshop and updated README"
-git push
-```
