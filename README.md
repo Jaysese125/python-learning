@@ -1,65 +1,73 @@
-# Python Learning Journey 🐍
+# 🐍 Python Learning Journey
 
-A personal, hands-on record of my progress through the **freeCodeCamp Python Certification** curriculum.
+A hands-on record of my progress through the **freeCodeCamp Python Certification** curriculum.
 
-The purpose of this repository is to understand Python fundamentals, practice problem-solving, and become comfortable writing programs independently—not simply copying generated solutions.
+My goal is to understand Python fundamentals, develop problem-solving skills, and become comfortable writing programs independently.
 
-## Repository Structure
+## 📚 Repository Structure
 
-Lessons are grouped by course section. Most lesson folders contain:
+The top-level folders follow the order of the freeCodeCamp course:
 
-- `notes.md` — explanations, examples, and lessons learned.
+| Folder | Course section | Current progress |
+|---|---|---:|
+| [`01_Python_Basics/`](01_Python_Basics/) | Python Basics | **149/149 steps** |
+| [`02_Install_Python/`](02_Install_Python/) | Install Python | **5/5 steps** |
+| [`03_Loops_and_Sequences/`](03_Loops_and_Sequences/) | Loops and Sequences | **31/31 steps** |
+| [`04_Dictionaries_and_Sets/`](04_Dictionaries_and_Sets/) | Dictionaries and Sets | **1/54 steps** |
+
+Most lesson folders contain:
+
+- `notes.md` — explanations, examples, and personal takeaways.
 - `*.py` — practice code and workshop solutions.
 - `*.png` — screenshots of exercises or results, when useful.
 
-| Folder | Contents |
-|---|---|
-| [`01_Python_Basics/`](01_Python_Basics/) | Python fundamentals, small projects, review, and quiz |
-| [`02_Install_Python/`](02_Install_Python/) | Installing Python, running scripts, and using the interactive shell |
-| [`03_Loops_and_Sequences/`](03_Loops_and_Sequences/) | Loops, lists, tuples, comprehensions, iterators, and practice projects |
-| [`04_Dictionaries_and_Sets/`](04_Dictionaries_and_Sets/) | Dictionary and set concepts; currently in progress |
+## 📈 Overall Course Progress
 
-## Learning Progress
+**186 of 587 steps complete** (about 31.7%).
 
-| Section | Progress | Status |
+| Course section | Progress | Status |
 |---|---:|---|
-| Python Basics | 18/18 modules | Completed |
-| Install Python | 3/3 modules | Completed |
-| Loops and Sequences | 5/5 modules (14 sub-lessons) | Completed |
-| Dictionaries and Sets | 1 lesson documented | In progress |
+| Python Basics | 149/149 | ✅ Completed |
+| Install Python | 5/5 | ✅ Completed |
+| Loops and Sequences | 31/31 | ✅ Completed |
+| Dictionaries and Sets | 1/54 | 🚧 In progress |
+| Remaining course content | 0/348 counted here | ⏳ Not yet documented |
 
-### Assessment Results
+## 🧠 Current Learning Focus
 
-| Assessment | Result |
-|---|---:|
-| Python Basics Quiz | 19/20 (95%) |
-| Python Installation Quiz | 10/10 (100%) |
-| Loops and Sequences Quiz | 20/20 (100%) |
+### Dictionaries and Sets — 1/54 steps complete
 
-## Notes and Naming Conventions
+The current freeCodeCamp section includes:
 
-To keep the repository easy to navigate:
+- **Working with Dictionaries and Sets**
+  - What Are Dictionaries, and How Do They Work?
+  - What Are Some Common Techniques to Loop Over a Dictionary?
+  - What Are Sets, and How Do They Work?
+- **Working with Modules** — not started.
 
-- Use **numbered folders** to preserve the order of lessons.
-- Use **Pascal-style lesson titles with underscores** for lesson-folder names, following the existing course structure.
-- Use **`snake_case.py`** for Python filenames.
-- Use **`notes.md`** for lesson documentation.
-- Give screenshots descriptive names that match the lesson or script when practical.
+The dictionary and set notes and practice script are in:
 
-The notes are personal study material. They may include first attempts, corrections, examples, and reflections—not just final answers.
+`04_Dictionaries_and_Sets/01_Working_with_Dictionaries_and_Sets/`
 
-## Current Focus
+## 🗂️ Naming Conventions
 
-I am working through **Dictionaries and Sets** before moving on to the next topics in the certification curriculum.
+- Top-level course folders use a two-digit prefix to preserve course order.
+- Lesson folders use a two-digit prefix to preserve lesson order.
+- Folder names use descriptive words separated by underscores.
+- Python files use `snake_case.py`.
+- Lesson documentation uses `notes.md`.
+- Screenshots use descriptive names related to their lesson or script.
 
-## Goals
+Folder names stay emoji-free so paths remain easy to type and use in terminals. Emojis are used in this README to make sections easier to scan.
+
+## 🎯 Learning Goals
 
 - [ ] Complete the freeCodeCamp Python Certification.
 - [ ] Build at least five practical Python projects.
-- [ ] Strengthen problem-solving and debugging skills.
-- [ ] Become comfortable writing Python programs independently.
+- [ ] Improve problem-solving and debugging skills.
+- [ ] Write programs independently and confidently.
 - [ ] Apply Python to scripting, automation, networking, and cybersecurity.
 
 ---
 
-*This repository records my progress, practice, mistakes, and improvements as I continue learning Python.* 🐍
+*This repository documents my progress, practice, mistakes, and improvements as I continue learning Python.* 🚀
