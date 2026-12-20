@@ -15,12 +15,32 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 ├── .vscode/
 │   └── settings.json
 │
-├── Install_Python/
+├── 01_Python_Basics/
+│   ├── 01_Introduction_to_Python/
+│   ├── 02_Variables_and_Data_Types/
+│   ├── 03_Report_card_printer/
+│   ├── 04_Introduction_to_Strings/
+│   ├── 05_Build_an_Employee_Profile_Generator/
+│   ├── 06_Build_an_Employee_Profile_Validation/
+│   ├── 07_Numbers_and_Mathematical_Operations/
+│   ├── 08_Build_a_Bill_Splitter/
+│   ├── 09_Booleans_and_Conditionals/
+│   ├── 10_Build_a_Movie_Ticket_Booking_Calculator/
+│   ├── 11_Build_a_Travel_Weather_Planner/
+│   ├── 12_Understanding_Function_and_Scope/
+│   ├── 13_Build_a_Kitchen_Inventory_Tracker/
+│   ├── 14_Build_an_Apply_Discount_Function/
+│   ├── 15_Build_a_Caesar_Cipher/
+│   ├── 16_Build_an_RPG_Character/
+│   ├── 17_Python_Basics_Review/
+│   └── 18_Python_Basics_Quiz/
+│
+├── 02_Install_Python/
 │   ├── 01_How_Do_You_Install_Configure_and_Use_Python_in_Your_Local_Environment/
 │   ├── 02_Python_Installation_Review/
 │   └── 03_Python_Installation_Quiz/
 │
-├── Loops_and_Sequences/
+├── 03_Loops_and_Sequences/
 │   ├── 01_Working_with_Loops_and_Sequences/
 │   │   ├── working_with_loops.png
 │   │   ├── How_Do_Loops_Work/
@@ -34,42 +54,17 @@ My goal is to understand Python fundamentals and develop the ability to write pr
 │   │   └── What_Are_Tuples_and_How_Do_They_Work/
 │   │
 │   ├── 02_Build_a_PIN_Extractor/
-│   │   ├── notes.md
-│   │   ├── pinextractor.png
-│   │   └── pinextractor.py
-│   │
 │   ├── 03_Build_a_Number_Pattern_Generator/
-│   │   ├── notes.md
-│   │   ├── patterngen.png
-│   │   └── patterngen.py
-│   │
 │   ├── 04_Loops_and_Sequences_Review/
-│   │   ├── notes.md
-│   │   └── review.png
-│   │
 │   └── 05_Loops_and_Sequences_Quiz/
-│       ├── notes.md
-│       └── quiz.png
 │
-└── Python_Basics/
-    ├── 01_Introduction_to_Python/
-    ├── 02_Variables_and_Data_Types/
-    ├── 03_Report_card_printer/
-    ├── 04_Introduction_to_Strings/
-    ├── 05_Build_an_Employee_Profile_Generator/
-    ├── 06_Build_an_Employee_Profile_Validation/
-    ├── 07_Numbers_and_Mathematical_Operations/
-    ├── 08_Build_a_Bill_Splitter/
-    ├── 09_Booleans_and_Conditionals/
-    ├── 10_Build_a_Movie_Ticket_Booking_Calculator/
-    ├── 11_Build_a_Travel_Weather_Planner/
-    ├── 12_Understanding_Function_and_Scope/
-    ├── 13_Build_a_Kitchen_Inventory_Tracker/
-    ├── 14_Build_an_Apply_Discount_Function/
-    ├── 15_Build_a_Caesar_Cipher/
-    ├── 16_Build_an_RPG_Character/
-    ├── 17_Python_Basics_Review/
-    └── 18_Python_Basics_Quiz/
+└── 04_Dictionaries_and_Sets/
+    ├── 01_Working_with_Dictionaries_and_Sets/
+    │   ├── 01_Working_with_Dictionaries_and_Sets/
+    │   │   ├── dictionaries_and_sets.py
+    │   │   └── notes.md
+    │   └── 02_What_Are_Some_Common_Techniques_to_Loop_Over_a_Dictionary/
+    └── 02_Working_with_Modules/
 ```
 
 ## 📚 Repository Contents
@@ -82,15 +77,15 @@ Each lesson contains learning materials and exercises.
 
 ## 🗺️ Course Progress
 
-### 1. Install Python
-- [x] **01 – How Do You Install, Configure, and Use Python?**
-- [x] **02 – Python Installation Review**
-- [x] **03 – Python Installation Quiz** (Score: 10/10)
-
-### 2. Python Basics
+### 1. Python Basics
 - [x] **01 to 16** – Completed all lessons and workshops including Variables, Strings, Math, Booleans, Conditionals, and Functions.
 - [x] **17 – Python Basics Review**
 - [x] **18 – Python Basics Quiz** (Score: 19/20)
+
+### 2. Install Python
+- [x] **01 – How Do You Install, Configure, and Use Python?**
+- [x] **02 – Python Installation Review**
+- [x] **03 – Python Installation Quiz** (Score: 10/10)
 
 ### 3. Loops and Sequences
 
@@ -180,13 +175,33 @@ This section introduces Python sequences and prepares for working with loops and
 #### 05 – Loops and Sequences Quiz
 - [x] **Loops and Sequences Quiz** (Score: 20/20)
 
+### 4. Dictionaries and Sets
+
+This section introduces dictionaries (key–value mappings) and sets, and prepares for working with modules.
+
+#### 01 – Working with Dictionaries and Sets
+
+- [x] **What Are Dictionaries, and How Do They Work?**
+  - Creating dictionaries with `{}` and the `dict()` constructor.
+  - Accessing and updating values with bracket notation.
+  - Safe lookups using `.get(key, default)`.
+  - Viewing contents with `.keys()`, `.values()`, and `.items()`.
+  - Clearing with `.clear()`.
+  - Removing items with `.pop()` and `.popitem()`.
+  - Merging with `.update()`.
+
+- [ ] **What Are Some Common Techniques to Loop Over a Dictionary** *(in progress)*
+
+#### 02 – Working with Modules *(not started)*
+
 ## 📊 Learning Progress
 
 | Section | Progress |
 |---|---|
-| Install Python | 3/3 modules completed |
 | Python Basics | 18/18 modules completed |
+| Install Python | 3/3 modules completed |
 | Loops and Sequences | 5/5 modules completed (14 sub-lessons) |
+| Dictionaries and Sets | 1 lesson documented; remaining in progress |
 
 ## 🎯 My Goals
 
