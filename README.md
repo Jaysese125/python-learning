@@ -31,7 +31,7 @@ Most lesson folders contain:
 | Install Python | 5/5 | ✅ Completed |
 | Loops and Sequences | 31/31 | ✅ Completed |
 | Dictionaries and Sets | 1/54 | 🚧 In progress |
-| Remaining course content | 0/348 counted here | ⏳ Not yet documented |
+| Later course sections | Not started | ⏳ To be added |
 
 ## 🧠 Current Learning Focus
 
