@@ -40,14 +40,12 @@ Most lesson folders contain:
 The current freeCodeCamp section includes:
 
 - **Working with Dictionaries and Sets**
-  - What Are Dictionaries, and How Do They Work?
-  - What Are Some Common Techniques to Loop Over a Dictionary?
-  - What Are Sets, and How Do They Work?
+  - [What Are Dictionaries, and How Do They Work?](04_Dictionaries_and_Sets/01_Working_with_Dictionaries_and_Sets/01_What_Are_Dictionaries_and_How_Do_They_Work/)
+  - [What Are Some Common Techniques to Loop Over a Dictionary?](04_Dictionaries_and_Sets/01_Working_with_Dictionaries_and_Sets/02_What_Are_Some_Common_Techniques_to_Loop_Over_a_Dictionary/)
+  - What Are Sets, and How Do They Work? — upcoming
 - **Working with Modules** — not started.
 
-The dictionary and set notes and practice script are in:
-
-`04_Dictionaries_and_Sets/01_Working_with_Dictionaries_and_Sets/`
+Each lesson is organized in its own numbered folder with a `notes.md` file and a Python practice script.
 
 ## 🗂️ Naming Conventions
 
